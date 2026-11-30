@@ -7,3 +7,4 @@
 2026-11-25-1 acervo/ia/entrega-caixas.jpg
 2026-11-26-1 acervo/ia/noite-rua.jpg
 2026-11-27-1 acervo/ia/condominio-portaria.jpg
+2026-11-30-1 acervo/ia/noite-garagem.jpg
